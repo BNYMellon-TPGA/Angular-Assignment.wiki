@@ -1,5 +1,3 @@
-# TPGA UI (Angular) Assignment
-
 ## TOTAL DURATION: 4 Hours
 
 <br />
